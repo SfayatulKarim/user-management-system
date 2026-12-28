@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>User Management System</h1>
+    <p>Welcome to Admin Dashboard</p>
+
+    <h2>User Registration</h2>
+
+    <form id="registerForm">
+        <label>Name:</label><br>
+        <input type="text" id="name" placeholder="Enter your name"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" id="email" placeholder="Enter your email"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" id="password" placeholder="Enter your password"><br><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <h2>User Login</h2>
+
+    <form id="loginForm">
+        <label>Email:</label><br>
+        <input type="email" id="loginEmail" placeholder="Enter your email"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" id="loginPassword" placeholder="Enter your password"><br><br>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <hr>
+
+    <h2>All Users</h2>
+
+    <table border="1" cellpadding="10">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="userList">
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h2>Message</h2>
+    <p id="message">No message yet.</p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
